@@ -1,0 +1,117 @@
+#inf-block{
+    justify-content: center;
+    background-color: #FDFDFD;
+    margin-left: 30vh;
+    margin-right: 30vh;
+    border: 0.2em solid #A3B6D1 ;
+    border-radius: 1em;
+
+}
+
+#title{
+    font-size: 1.3em;
+    text-align: center;
+    padding: 0.5em 0em;
+    border-bottom: 0.2em solid #A3B6D1 ;
+    border-radius: 2em;
+}
+
+#option-inf{
+    margin: 2em;
+    display: grid;
+    grid-gap: 1.5em;
+    grid-template-columns: repeat(auto-fill, 18em);
+}
+
+.inf{
+    margin: 0em;
+}
+
+#search-button{
+    width: 2.5em;
+}
+
+#no-data-message{
+    margin: 1em;
+}
+
+#chart-container {
+    height: 20em;
+    margin: 30px 0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#priceChart {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.grid-container {
+    margin-left: 30vh;
+    margin-right: 30vh;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.greek-item {
+    border: 0.2em solid #A3B6D1;
+    background-color: #FDFDFD;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.greek-item:hover{
+        background-color: #F4F5F8;
+
+}
+
+.greek-label {
+    display: block;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.greek-value {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #5D5C5C;
+}
+
+.section-title {
+        margin-left: 30vh;
+    margin-right: 30vh;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #5D5C5C;
+    border-bottom: 2px solid #A3B6D1;
+    padding-bottom: 8px;
+    font-size: 18px;
+}
+
+.inf-row {
+    display: flex;
+    border-bottom: 1px solid #eee;
+}
+
+.inf-label {
+    white-space: nowrap;
+    margin-right: 1em;
+    font-weight: 600;
+    color: #5D5C5C;
+}
+
+.inf-value {
+    white-space: nowrap;
+    margin: 0em;
+    font-weight: 500;
+        color: #5D5C5C;
+
+}

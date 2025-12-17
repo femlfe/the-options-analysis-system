@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|c:\\users\\femlf\\source\\repos\\calculationoptions\\calculationoptions\\services\\backgroundcalculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|solutionrelative:calculationoptions\\services\\backgroundcalculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|c:\\users\\femlf\\source\\repos\\calculationoptions\\calculationoptions\\classes\\calculations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|solutionrelative:calculationoptions\\classes\\calculations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|c:\\users\\femlf\\source\\repos\\calculationoptions\\calculationoptions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|solutionrelative:calculationoptions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|c:\\users\\femlf\\source\\repos\\calculationoptions\\calculationoptions\\models\\results\\optionresultscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|solutionrelative:calculationoptions\\models\\results\\optionresultscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|c:\\users\\femlf\\source\\repos\\calculationoptions\\calculationoptions\\models\\results\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|solutionrelative:calculationoptions\\models\\results\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|c:\\users\\femlf\\source\\repos\\calculationoptions\\calculationoptions\\interfaces\\iresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|solutionrelative:calculationoptions\\interfaces\\iresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|c:\\users\\femlf\\source\\repos\\calculationoptions\\calculationoptions\\services\\resultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDFD4A4A-15BE-6069-275B-ECAEE40F7887}|CalculationOptions\\CalculationOptions.csproj|solutionrelative:calculationoptions\\services\\resultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OptionResultsContext.cs",
+              "DocumentMoniker": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Models\\Results\\OptionResultsContext.cs",
+              "RelativeDocumentMoniker": "CalculationOptions\\Models\\Results\\OptionResultsContext.cs",
+              "ToolTip": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Models\\Results\\OptionResultsContext.cs",
+              "RelativeToolTip": "CalculationOptions\\Models\\Results\\OptionResultsContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:07:01.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Models\\Results\\Result.cs",
+              "RelativeDocumentMoniker": "CalculationOptions\\Models\\Results\\Result.cs",
+              "ToolTip": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Models\\Results\\Result.cs",
+              "RelativeToolTip": "CalculationOptions\\Models\\Results\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:06:30.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BackgroundCalculationService.cs",
+              "DocumentMoniker": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Services\\BackgroundCalculationService.cs",
+              "RelativeDocumentMoniker": "CalculationOptions\\Services\\BackgroundCalculationService.cs",
+              "ToolTip": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Services\\BackgroundCalculationService.cs",
+              "RelativeToolTip": "CalculationOptions\\Services\\BackgroundCalculationService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:03:07.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculations.cs",
+              "DocumentMoniker": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Classes\\Calculations.cs",
+              "RelativeDocumentMoniker": "CalculationOptions\\Classes\\Calculations.cs",
+              "ToolTip": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Classes\\Calculations.cs",
+              "RelativeToolTip": "CalculationOptions\\Classes\\Calculations.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwHMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:02:57.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResultService.cs",
+              "DocumentMoniker": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Services\\ResultService.cs",
+              "RelativeDocumentMoniker": "CalculationOptions\\Services\\ResultService.cs",
+              "ToolTip": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Services\\ResultService.cs",
+              "RelativeToolTip": "CalculationOptions\\Services\\ResultService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:14:25.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IResultService.cs",
+              "DocumentMoniker": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Interfaces\\IResultService.cs",
+              "RelativeDocumentMoniker": "CalculationOptions\\Interfaces\\IResultService.cs",
+              "ToolTip": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Interfaces\\IResultService.cs",
+              "RelativeToolTip": "CalculationOptions\\Interfaces\\IResultService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:14:19.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Program.cs",
+              "RelativeDocumentMoniker": "CalculationOptions\\Program.cs",
+              "ToolTip": "C:\\Users\\femlf\\source\\repos\\CalculationOptions\\CalculationOptions\\Program.cs",
+              "RelativeToolTip": "CalculationOptions\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAEwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:15:02.824Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

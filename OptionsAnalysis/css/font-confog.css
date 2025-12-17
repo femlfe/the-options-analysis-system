@@ -1,0 +1,10 @@
+/* Обычный */
+@font-face {
+	font-family: 'Unbounded'; 
+	src: url(/fonts/IH/Unbounded-Regular.ttf); 
+}
+/* Жирный */
+@font-face {
+	font-family: 'Unbounded-Bold'; 
+	src: url(/fonts/IH/Unbounded-Bold.ttf); 
+}

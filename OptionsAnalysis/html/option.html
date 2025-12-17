@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Option Details</title>
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="stylesheet" href="/css/font-config.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/js/load-option.js" defer></script>
+    <link rel="stylesheet" href="/css/option.css">
+</head>
+<body onload="loadOptionData()">
+    <div id="main-panel">
+        <div id="search-panel">
+            <img onclick="location.href='/html/index.html';" id="search-button" src="/img/three-lines.png" alt="Back">
+        </div>
+        
+        <div id="inf-block">
+            <div id="title">
+                Информация об опционе
+            </div>
+
+            <div id="option-inf">
+                <div class="inf-row">
+                    <span class="inf-label">OPTION ID:</span>
+                    <span id="option-id" class="inf-value">Загрузка...</span>
+                </div>
+                <div class="inf-row">
+                    <span class="inf-label">TYPE:</span>
+                    <span id="option-type" class="inf-value">Загрузка...</span>
+                </div>
+                <div class="inf-row">
+                    <span class="inf-label">ASSET PRICE:</span>
+                    <span id="asset-price" class="inf-value">Загрузка...</span>
+                </div>
+                <div class="inf-row">
+                    <span class="inf-label">OPTION PRICE:</span>
+                    <span id="current-price" class="inf-value">Загрузка...</span>
+                </div>
+                                <div class="inf-row">
+                    <span class="inf-label">LAST UPDATE:</span>
+                    <span id="expiration-date" class="inf-value">Загрузка...</span>
+                </div>
+            </div>
+            
+            <div id="chart-container">
+                <canvas id="priceChart"></canvas>
+            </div>
+                       
+        </div>
+
+         <div class="section-title">Греки опциона:</div>
+            <div id="greeks-container" class="grid-container">
+                <div class="greek-item">
+                    <span class="greek-label">Delta (Δ)</span>
+                    <span id="delta" class="greek-value">-</span>
+                </div>
+                <div class="greek-item">
+                    <span class="greek-label">Gamma (Γ)</span>
+                    <span id="gamma" class="greek-value">-</span>
+                </div>
+                <div class="greek-item">
+                    <span class="greek-label">Theta (Θ)</span>
+                    <span id="theta" class="greek-value">-</span>
+                </div>
+                <div class="greek-item">
+                    <span class="greek-label">Vega (ν)</span>
+                    <span id="vega" class="greek-value">-</span>
+                </div>
+                <div class="greek-item">
+                    <span class="greek-label">Rho (ρ)</span>
+                    <span id="rho" class="greek-value">-</span>
+                </div>
+            </div>
+    </div>
+</body>
+</html>
