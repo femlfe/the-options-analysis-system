@@ -43,16 +43,8 @@ function displayOptions(options) {
         html += `
             <p class="option" 
                data-id="${str}" 
-               data-isCall="true"
                data-search="${str.toLowerCase()},call">
-               ${str} Call
-            </p>`;
-        html += `
-            <p class="option" 
-               data-id="${str}" 
-               data-isCall="false"
-               data-search="${str.toLowerCase()},put">
-               ${str} Put
+               ${str} 
             </p>`;
     });
     

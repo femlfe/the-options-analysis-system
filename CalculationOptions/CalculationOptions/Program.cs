@@ -12,6 +12,7 @@ using Serilog;
 using CalculationOptions.Models.Results;
 
 namespace CalculationConsoleApp;
+
 class Program
 {
     static void Main(string[] args)

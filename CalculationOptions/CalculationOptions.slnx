@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="../CRR/CRR/CRR_Model.csproj" />
+  <Project Path="../../CRR/CRR/CRR_Model.csproj" />
   <Project Path="CalculationOptions/CalculationOptions.csproj" />
 </Solution>

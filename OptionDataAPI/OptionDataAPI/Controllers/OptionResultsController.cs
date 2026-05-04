@@ -40,16 +40,15 @@ namespace OptionDataAPI.Controllers
         /// Апи для получения результатов расчета опциона по id и типу
         /// </summary>
         /// <param name="id">Id опциона</param>
-        /// <param name="type">Тип опциона (Call или Put)</param>
         /// <returns></returns>
         // GET api/optionresults/{id}&{type}
         [HttpGet("{id}")]
-        public async Task<ActionResult<List<Result>>> GetOption(string id, bool type)
+        public async Task<ActionResult<List<Result>>> GetOption(string id)
         {
             try
             {
 
-                List<Result> optionResults = await _context.Results.Where(c => c.OptionId == id && c.OptionType == type).ToListAsync();
+                List<Result> optionResults = await _context.Results.Where(c => c.OptionId == id).ToListAsync();
 
                 if (optionResults.Count == 0)
                 {

@@ -1,40 +1,42 @@
 ﻿using CalculationOptions.Interfaces;
 using CalculationOptions.Models.Results;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
-namespace CalculationOptions.Services
+internal class ResultService : IResultService
 {
-    /// <summary>
-    /// Класс для работы с базой данных для записи результатов
-    /// </summary>
-    internal class ResultService : IResultService
+    protected readonly OptionResultsContext _contextResult;
+    private readonly object _lockObject = new object();
+    private List<Result> _buffer = new List<Result>();
+    private const int BatchSize = 100;  // размер пакета
+
+    public ResultService(OptionResultsContext context)
     {
-        protected readonly OptionResultsContext _contextResult;
+        _contextResult = context;
+    }
 
-        public ResultService(OptionResultsContext context)
+    public bool AddResult(Result result)
+    {
+        lock (_lockObject)
         {
-            _contextResult = context;
+            _buffer.Add(result);
+
+            // Если накопилось достаточно или принудительно сохраняем
+            if (_buffer.Count >= BatchSize)
+            {
+                return FlushBuffer();
+            }
+            return true;  // временно успешно, но еще не сохранено
         }
+    }
 
-        /// <summary>
-        /// Добавление результата в таблицу
-        /// </summary>
-        /// <param name="result">результат</param>
-        /// <returns>успешность сохранения</returns>
-        public bool AddResult(Result result)
+    public bool FlushBuffer()  // вызывать в конце всех расчетов
+    {
+        lock (_lockObject)
         {
-            _contextResult.Add(result);
-            return SaveDb();
-        }
+            if (_buffer.Count == 0) return true;
 
-        /// <summary>
-        /// Сохранение базы данных
-        /// </summary>
-        private bool SaveDb()
-        {
+            _contextResult.AddRange(_buffer);
             var saved = _contextResult.SaveChanges();
+            _buffer.Clear();
             return saved > 0;
         }
     }

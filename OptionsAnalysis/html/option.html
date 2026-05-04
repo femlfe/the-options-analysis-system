@@ -26,22 +26,26 @@
                     <span class="inf-label">OPTION ID:</span>
                     <span id="option-id" class="inf-value">Загрузка...</span>
                 </div>
-                <div class="inf-row">
+
+                                <div class="inf-row">
                     <span class="inf-label">TYPE:</span>
                     <span id="option-type" class="inf-value">Загрузка...</span>
                 </div>
+
                 <div class="inf-row">
                     <span class="inf-label">ASSET PRICE:</span>
                     <span id="asset-price" class="inf-value">Загрузка...</span>
                 </div>
                 <div class="inf-row">
-                    <span class="inf-label">OPTION PRICE:</span>
+                    <span class="inf-label">RIGHT OPTION PRICE:</span>
                     <span id="current-price" class="inf-value">Загрузка...</span>
                 </div>
-                                <div class="inf-row">
+                <div class="inf-row">
                     <span class="inf-label">LAST UPDATE:</span>
                     <span id="expiration-date" class="inf-value">Загрузка...</span>
                 </div>
+
+
             </div>
             
             <div id="chart-container">
@@ -50,29 +54,30 @@
                        
         </div>
 
-         <div class="section-title">Греки опциона:</div>
+         <div class="section-title">Option greeks:</div>
             <div id="greeks-container" class="grid-container">
-                <div class="greek-item">
+                <div class="greek-item" data-greek="delta">
                     <span class="greek-label">Delta (Δ)</span>
                     <span id="delta" class="greek-value">-</span>
                 </div>
-                <div class="greek-item">
+                <div class="greek-item" data-greek="gamma">
                     <span class="greek-label">Gamma (Γ)</span>
                     <span id="gamma" class="greek-value">-</span>
                 </div>
-                <div class="greek-item">
+                <div class="greek-item" data-greek="theta">
                     <span class="greek-label">Theta (Θ)</span>
                     <span id="theta" class="greek-value">-</span>
                 </div>
-                <div class="greek-item">
+                <div class="greek-item" data-greek="vega">
                     <span class="greek-label">Vega (ν)</span>
                     <span id="vega" class="greek-value">-</span>
                 </div>
-                <div class="greek-item">
+                <div class="greek-item" data-greek="rho">
                     <span class="greek-label">Rho (ρ)</span>
                     <span id="rho" class="greek-value">-</span>
                 </div>
             </div>
     </div>
+
 </body>
 </html>

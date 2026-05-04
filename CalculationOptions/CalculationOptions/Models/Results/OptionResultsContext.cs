@@ -30,9 +30,7 @@ public partial class OptionResultsContext : DbContext
             entity.ToTable("Result");
 
             entity.Property(e => e.FixationDate).HasColumnType("datetime");
-            entity.Property(e => e.OptionId)
-                .HasMaxLength(25)
-                .IsUnicode(false);
+            entity.Property(e => e.OptionId).HasMaxLength(25);
         });
 
         OnModelCreatingPartial(modelBuilder);

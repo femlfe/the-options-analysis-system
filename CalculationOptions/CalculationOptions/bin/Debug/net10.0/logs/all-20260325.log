@@ -1,0 +1,392 @@
+2026-03-25 09:31:25.091 [INF] Начало вычислений
+2026-03-25 09:31:26.879 [ERR] An exception occurred in the database while saving changes for context type 'CalculationOptions.Models.Results.OptionResultsContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Не удалось вставить значение NULL в столбец "ResultId", таблицы "OptionResults.dbo.Result"; в столбце запрещены значения NULL. Ошибка в INSERT.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.Read()
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDataReader.Read()
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSet(Int32 startCommandIndex, RelationalDataReader reader)
+ClientConnectionId:fd7189c1-9237-4693-955b-6be59a58218f
+Error Number: 515, State: 2, Class: 16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSet(Int32 startCommandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__114_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Не удалось вставить значение NULL в столбец "ResultId", таблицы "OptionResults.dbo.Result"; в столбце запрещены значения NULL. Ошибка в INSERT.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.Read()
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDataReader.Read()
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSet(Int32 startCommandIndex, RelationalDataReader reader)
+ClientConnectionId:fd7189c1-9237-4693-955b-6be59a58218f
+Error Number: 515, State: 2, Class: 16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSet(Int32 startCommandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__114_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+2026-03-25 09:31:26.903 [ERR] При проведении расчетов возникла ошибка: Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Не удалось вставить значение NULL в столбец "ResultId", таблицы "OptionResults.dbo.Result"; в столбце запрещены значения NULL. Ошибка в INSERT.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.Read()
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDataReader.Read()
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSet(Int32 startCommandIndex, RelationalDataReader reader)
+ClientConnectionId:fd7189c1-9237-4693-955b-6be59a58218f
+Error Number: 515, State: 2, Class: 16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSet(Int32 startCommandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__114_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at CalculationOptions.Services.ResultService.SaveDb() in C:\Users\femlf\source\repos\the-options-analysis-system\CalculationOptions\CalculationOptions\Services\ResultService.cs:line 37
+   at CalculationOptions.Services.ResultService.AddResult(Result result) in C:\Users\femlf\source\repos\the-options-analysis-system\CalculationOptions\CalculationOptions\Services\ResultService.cs:line 29
+   at CalculationOptions.Classes.Calculations.CalculateResults() in C:\Users\femlf\source\repos\the-options-analysis-system\CalculationOptions\CalculationOptions\Classes\Calculations.cs:line 128
+2026-03-25 09:37:42.193 [INF] Начало вычислений
+2026-03-25 09:37:43.357 [ERR] An exception occurred while iterating over the results of a query for context type 'CalculationOptions.Models.PrimaryData.TestFinancialAssetsDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.Double' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method18(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.Double' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method18(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+2026-03-25 09:37:43.389 [ERR] При проведении расчетов возникла ошибка: System.InvalidCastException: Unable to cast object of type 'System.Double' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method18(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at CalculationOptions.Services.PrimaryDataService.GetActives() in C:\Users\femlf\source\repos\the-options-analysis-system\CalculationOptions\CalculationOptions\Services\PrimaryDataService.cs:line 29
+   at CalculationOptions.Classes.Calculations.CalculateResults() in C:\Users\femlf\source\repos\the-options-analysis-system\CalculationOptions\CalculationOptions\Classes\Calculations.cs:line 44
+2026-03-25 09:39:22.926 [INF] Начало вычислений
+2026-03-25 09:39:24.077 [ERR] An exception occurred while iterating over the results of a query for context type 'CalculationOptions.Models.PrimaryData.TestFinancialAssetsDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.Double' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method18(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.Double' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method18(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+2026-03-25 09:39:24.114 [ERR] При проведении расчетов возникла ошибка: System.InvalidCastException: Unable to cast object of type 'System.Double' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method18(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at CalculationOptions.Services.PrimaryDataService.GetActives() in C:\Users\femlf\source\repos\the-options-analysis-system\CalculationOptions\CalculationOptions\Services\PrimaryDataService.cs:line 29
+   at CalculationOptions.Classes.Calculations.CalculateResults() in C:\Users\femlf\source\repos\the-options-analysis-system\CalculationOptions\CalculationOptions\Classes\Calculations.cs:line 44
+2026-03-25 09:41:18.512 [INF] Начало вычислений
+2026-03-25 09:41:19.657 [ERR] An exception occurred while iterating over the results of a query for context type 'CalculationOptions.Models.PrimaryData.TestFinancialAssetsDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.Double' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method18(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.Double' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method18(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+2026-03-25 09:41:19.687 [ERR] При проведении расчетов возникла ошибка: System.InvalidCastException: Unable to cast object of type 'System.Double' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method18(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at CalculationOptions.Services.PrimaryDataService.GetActives() in C:\Users\femlf\source\repos\the-options-analysis-system\CalculationOptions\CalculationOptions\Services\PrimaryDataService.cs:line 29
+   at CalculationOptions.Classes.Calculations.CalculateResults() in C:\Users\femlf\source\repos\the-options-analysis-system\CalculationOptions\CalculationOptions\Classes\Calculations.cs:line 44
+2026-03-25 09:47:06.353 [INF] Начало вычислений
+2026-03-25 09:47:07.718 [INF] Расчет для опциона 1 был успешно занесен в базу данных
+2026-03-25 09:47:07.721 [INF] Расчет для опциона 2 был успешно занесен в базу данных
+2026-03-25 09:47:07.724 [INF] Расчет для опциона 3 был успешно занесен в базу данных
+2026-03-25 09:47:07.731 [INF] Расчет для опциона 4 был успешно занесен в базу данных
+2026-03-25 09:47:07.734 [INF] Расчет для опциона 5 был успешно занесен в базу данных
+2026-03-25 09:47:07.743 [INF] Расчет для опциона 6 был успешно занесен в базу данных
+2026-03-25 09:47:07.747 [INF] Расчет для опциона 7 был успешно занесен в базу данных
+2026-03-25 09:47:07.750 [INF] Расчет для опциона 8 был успешно занесен в базу данных
+2026-03-25 09:47:07.753 [INF] Расчет для опциона 9 был успешно занесен в базу данных
+2026-03-25 09:47:07.756 [INF] Расчет для опциона 10 был успешно занесен в базу данных
+2026-03-25 09:47:07.760 [INF] Расчет для опциона 11 был успешно занесен в базу данных
+2026-03-25 09:47:07.765 [INF] Расчет для опциона 12 был успешно занесен в базу данных
+2026-03-25 09:47:07.767 [INF] Расчет для опциона 13 был успешно занесен в базу данных
+2026-03-25 09:47:07.771 [INF] Расчет для опциона 14 был успешно занесен в базу данных
+2026-03-25 09:47:07.774 [INF] Расчет для опциона 15 был успешно занесен в базу данных
+2026-03-25 09:47:07.777 [INF] Расчет для опциона 16 был успешно занесен в базу данных
+2026-03-25 09:47:07.780 [INF] Расчет для опциона 17 был успешно занесен в базу данных
+2026-03-25 09:47:07.784 [INF] Расчет для опциона 18 был успешно занесен в базу данных
+2026-03-25 09:47:07.787 [INF] Расчет для опциона 19 был успешно занесен в базу данных
+2026-03-25 09:47:07.791 [INF] Расчет для опциона 20 был успешно занесен в базу данных
+2026-03-25 09:47:07.794 [INF] Расчет для опциона 21 был успешно занесен в базу данных
+2026-03-25 09:47:07.797 [INF] Расчет для опциона 22 был успешно занесен в базу данных
+2026-03-25 09:47:07.800 [INF] Расчет для опциона 23 был успешно занесен в базу данных
+2026-03-25 09:47:07.804 [INF] Расчет для опциона 24 был успешно занесен в базу данных
+2026-03-25 09:47:07.807 [INF] Расчет для опциона 25 был успешно занесен в базу данных
+2026-03-25 09:47:07.811 [INF] Расчет для опциона 26 был успешно занесен в базу данных
+2026-03-25 10:00:42.130 [INF] Начало вычислений
+2026-03-25 10:00:43.406 [INF] Расчет для опциона 1 был успешно занесен в базу данных
+2026-03-25 10:00:43.409 [INF] Расчет для опциона 2 был успешно занесен в базу данных
+2026-03-25 10:00:43.412 [INF] Расчет для опциона 3 был успешно занесен в базу данных
+2026-03-25 10:00:43.417 [INF] Расчет для опциона 4 был успешно занесен в базу данных
+2026-03-25 10:00:43.420 [INF] Расчет для опциона 5 был успешно занесен в базу данных
+2026-03-25 10:00:43.430 [INF] Расчет для опциона 6 был успешно занесен в базу данных
+2026-03-25 10:00:43.433 [INF] Расчет для опциона 7 был успешно занесен в базу данных
+2026-03-25 10:00:43.435 [INF] Расчет для опциона 8 был успешно занесен в базу данных
+2026-03-25 10:00:43.439 [INF] Расчет для опциона 9 был успешно занесен в базу данных
+2026-03-25 10:00:43.442 [INF] Расчет для опциона 10 был успешно занесен в базу данных
+2026-03-25 10:00:43.445 [INF] Расчет для опциона 11 был успешно занесен в базу данных
+2026-03-25 10:00:43.450 [INF] Расчет для опциона 12 был успешно занесен в базу данных
+2026-03-25 10:00:43.453 [INF] Расчет для опциона 13 был успешно занесен в базу данных
+2026-03-25 10:00:43.457 [INF] Расчет для опциона 14 был успешно занесен в базу данных
+2026-03-25 10:00:43.461 [INF] Расчет для опциона 15 был успешно занесен в базу данных
+2026-03-25 10:00:43.464 [INF] Расчет для опциона 16 был успешно занесен в базу данных
+2026-03-25 10:00:43.468 [INF] Расчет для опциона 17 был успешно занесен в базу данных
+2026-03-25 10:00:43.471 [INF] Расчет для опциона 18 был успешно занесен в базу данных
+2026-03-25 10:00:43.475 [INF] Расчет для опциона 19 был успешно занесен в базу данных
+2026-03-25 10:00:43.480 [INF] Расчет для опциона 20 был успешно занесен в базу данных
+2026-03-25 10:00:43.485 [INF] Расчет для опциона 21 был успешно занесен в базу данных
+2026-03-25 10:00:43.489 [INF] Расчет для опциона 22 был успешно занесен в базу данных
+2026-03-25 10:00:43.493 [INF] Расчет для опциона 23 был успешно занесен в базу данных
+2026-03-25 10:00:43.496 [INF] Расчет для опциона 24 был успешно занесен в базу данных
+2026-03-25 10:00:43.501 [INF] Расчет для опциона 25 был успешно занесен в базу данных
+2026-03-25 10:00:43.504 [INF] Расчет для опциона 26 был успешно занесен в базу данных
+2026-03-25 11:26:53.926 [INF] Начало вычислений
+2026-03-25 11:31:21.664 [INF] Начало вычислений
+2026-03-25 11:31:23.945 [INF] Расчет для опциона 1 был успешно занесен в базу данных
+2026-03-25 11:31:23.950 [INF] Расчет для опциона 2 был успешно занесен в базу данных
+2026-03-25 11:31:23.956 [INF] Расчет для опциона 3 был успешно занесен в базу данных
+2026-03-25 11:31:23.968 [INF] Расчет для опциона 4 был успешно занесен в базу данных
+2026-03-25 11:31:23.973 [INF] Расчет для опциона 5 был успешно занесен в базу данных
+2026-03-25 11:31:23.988 [INF] Расчет для опциона 6 был успешно занесен в базу данных
+2026-03-25 11:31:23.994 [INF] Расчет для опциона 7 был успешно занесен в базу данных
+2026-03-25 11:31:23.999 [INF] Расчет для опциона 8 был успешно занесен в базу данных
+2026-03-25 11:31:24.005 [INF] Расчет для опциона 9 был успешно занесен в базу данных
+2026-03-25 11:31:24.010 [INF] Расчет для опциона 10 был успешно занесен в базу данных
+2026-03-25 11:31:24.015 [INF] Расчет для опциона 11 был успешно занесен в базу данных
+2026-03-25 11:31:24.023 [INF] Расчет для опциона 12 был успешно занесен в базу данных
+2026-03-25 11:31:24.029 [INF] Расчет для опциона 13 был успешно занесен в базу данных
+2026-03-25 11:31:24.034 [INF] Расчет для опциона 14 был успешно занесен в базу данных
+2026-03-25 11:31:24.040 [INF] Расчет для опциона 15 был успешно занесен в базу данных
+2026-03-25 11:31:24.046 [INF] Расчет для опциона 16 был успешно занесен в базу данных
+2026-03-25 11:31:24.053 [INF] Расчет для опциона 17 был успешно занесен в базу данных
+2026-03-25 11:31:24.058 [INF] Расчет для опциона 18 был успешно занесен в базу данных
+2026-03-25 11:31:24.066 [INF] Расчет для опциона 19 был успешно занесен в базу данных
+2026-03-25 11:31:24.073 [INF] Расчет для опциона 20 был успешно занесен в базу данных
+2026-03-25 11:31:24.079 [INF] Расчет для опциона 21 был успешно занесен в базу данных
+2026-03-25 11:31:24.086 [INF] Расчет для опциона 22 был успешно занесен в базу данных
+2026-03-25 11:31:24.092 [INF] Расчет для опциона 23 был успешно занесен в базу данных
+2026-03-25 11:31:24.098 [INF] Расчет для опциона 24 был успешно занесен в базу данных
+2026-03-25 11:31:24.105 [INF] Расчет для опциона 25 был успешно занесен в базу данных
+2026-03-25 11:31:24.112 [INF] Расчет для опциона 26 был успешно занесен в базу данных
+2026-03-25 11:33:35.468 [INF] Начало вычислений
+2026-03-25 11:33:37.713 [INF] Расчет для опциона 1 был успешно занесен в базу данных
+2026-03-25 11:33:37.718 [INF] Расчет для опциона 2 был успешно занесен в базу данных
+2026-03-25 11:33:37.723 [INF] Расчет для опциона 3 был успешно занесен в базу данных
+2026-03-25 11:33:37.733 [INF] Расчет для опциона 4 был успешно занесен в базу данных
+2026-03-25 11:33:37.737 [INF] Расчет для опциона 5 был успешно занесен в базу данных
+2026-03-25 11:33:37.759 [INF] Расчет для опциона 6 был успешно занесен в базу данных
+2026-03-25 11:33:37.764 [INF] Расчет для опциона 7 был успешно занесен в базу данных
+2026-03-25 11:33:37.769 [INF] Расчет для опциона 8 был успешно занесен в базу данных
+2026-03-25 11:33:37.775 [INF] Расчет для опциона 9 был успешно занесен в базу данных
+2026-03-25 11:33:37.780 [INF] Расчет для опциона 10 был успешно занесен в базу данных
+2026-03-25 11:33:37.785 [INF] Расчет для опциона 11 был успешно занесен в базу данных
+2026-03-25 11:33:37.793 [INF] Расчет для опциона 12 был успешно занесен в базу данных
+2026-03-25 11:33:37.798 [INF] Расчет для опциона 13 был успешно занесен в базу данных
+2026-03-25 11:33:37.803 [INF] Расчет для опциона 14 был успешно занесен в базу данных
+2026-03-25 11:33:37.809 [INF] Расчет для опциона 15 был успешно занесен в базу данных
+2026-03-25 11:33:37.814 [INF] Расчет для опциона 16 был успешно занесен в базу данных
+2026-03-25 11:33:37.820 [INF] Расчет для опциона 17 был успешно занесен в базу данных
+2026-03-25 11:33:37.825 [INF] Расчет для опциона 18 был успешно занесен в базу данных
+2026-03-25 11:33:37.832 [INF] Расчет для опциона 19 был успешно занесен в базу данных
+2026-03-25 11:33:37.839 [INF] Расчет для опциона 20 был успешно занесен в базу данных
+2026-03-25 11:33:37.844 [INF] Расчет для опциона 21 был успешно занесен в базу данных
+2026-03-25 11:33:37.851 [INF] Расчет для опциона 22 был успешно занесен в базу данных
+2026-03-25 11:33:37.856 [INF] Расчет для опциона 23 был успешно занесен в базу данных
+2026-03-25 11:33:37.864 [INF] Расчет для опциона 24 был успешно занесен в базу данных
+2026-03-25 11:33:37.871 [INF] Расчет для опциона 25 был успешно занесен в базу данных
+2026-03-25 11:33:37.877 [INF] Расчет для опциона 26 был успешно занесен в базу данных
+2026-03-25 11:39:25.494 [INF] Начало вычислений
+2026-03-25 11:40:16.784 [INF] Начало вычислений
+2026-03-25 11:40:19.267 [INF] Расчет для опциона 1 был успешно занесен в базу данных
+2026-03-25 11:40:19.272 [INF] Расчет для опциона 2 был успешно занесен в базу данных
+2026-03-25 11:40:19.277 [INF] Расчет для опциона 3 был успешно занесен в базу данных
+2026-03-25 11:40:19.287 [INF] Расчет для опциона 4 был успешно занесен в базу данных
+2026-03-25 11:40:19.293 [INF] Расчет для опциона 5 был успешно занесен в базу данных
+2026-03-25 11:40:19.308 [INF] Расчет для опциона 6 был успешно занесен в базу данных
+2026-03-25 11:40:19.314 [INF] Расчет для опциона 7 был успешно занесен в базу данных
+2026-03-25 11:40:19.320 [INF] Расчет для опциона 8 был успешно занесен в базу данных
+2026-03-25 11:40:19.327 [INF] Расчет для опциона 9 был успешно занесен в базу данных
+2026-03-25 11:40:19.332 [INF] Расчет для опциона 10 был успешно занесен в базу данных
+2026-03-25 11:40:19.338 [INF] Расчет для опциона 11 был успешно занесен в базу данных
+2026-03-25 11:40:19.346 [INF] Расчет для опциона 12 был успешно занесен в базу данных
+2026-03-25 11:40:19.352 [INF] Расчет для опциона 13 был успешно занесен в базу данных
+2026-03-25 11:40:19.358 [INF] Расчет для опциона 14 был успешно занесен в базу данных
+2026-03-25 11:40:19.364 [INF] Расчет для опциона 15 был успешно занесен в базу данных
+2026-03-25 11:40:19.369 [INF] Расчет для опциона 16 был успешно занесен в базу данных
+2026-03-25 11:40:19.376 [INF] Расчет для опциона 17 был успешно занесен в базу данных
+2026-03-25 11:40:19.381 [INF] Расчет для опциона 18 был успешно занесен в базу данных
+2026-03-25 11:40:19.387 [INF] Расчет для опциона 19 был успешно занесен в базу данных
+2026-03-25 11:40:19.394 [INF] Расчет для опциона 20 был успешно занесен в базу данных
+2026-03-25 11:40:19.399 [INF] Расчет для опциона 21 был успешно занесен в базу данных
+2026-03-25 11:40:19.408 [INF] Расчет для опциона 22 был успешно занесен в базу данных
+2026-03-25 11:40:19.416 [INF] Расчет для опциона 23 был успешно занесен в базу данных
+2026-03-25 11:40:19.423 [INF] Расчет для опциона 24 был успешно занесен в базу данных
+2026-03-25 11:40:19.431 [INF] Расчет для опциона 25 был успешно занесен в базу данных
+2026-03-25 11:40:19.436 [INF] Расчет для опциона 26 был успешно занесен в базу данных
+2026-03-25 11:41:02.844 [INF] Начало вычислений
+2026-03-25 11:41:05.052 [INF] Расчет для опциона 1 был успешно занесен в базу данных
+2026-03-25 11:41:05.057 [INF] Расчет для опциона 2 был успешно занесен в базу данных
+2026-03-25 11:41:05.062 [INF] Расчет для опциона 3 был успешно занесен в базу данных
+2026-03-25 11:41:05.071 [INF] Расчет для опциона 4 был успешно занесен в базу данных
+2026-03-25 11:41:05.076 [INF] Расчет для опциона 5 был успешно занесен в базу данных
+2026-03-25 11:41:05.096 [INF] Расчет для опциона 6 был успешно занесен в базу данных
+2026-03-25 11:41:05.106 [INF] Расчет для опциона 7 был успешно занесен в базу данных
+2026-03-25 11:41:05.114 [INF] Расчет для опциона 8 был успешно занесен в базу данных
+2026-03-25 11:41:05.129 [INF] Расчет для опциона 9 был успешно занесен в базу данных
+2026-03-25 11:41:05.138 [INF] Расчет для опциона 10 был успешно занесен в базу данных
+2026-03-25 11:41:05.144 [INF] Расчет для опциона 11 был успешно занесен в базу данных
+2026-03-25 11:41:05.152 [INF] Расчет для опциона 12 был успешно занесен в базу данных
+2026-03-25 11:41:05.158 [INF] Расчет для опциона 13 был успешно занесен в базу данных
+2026-03-25 11:41:05.165 [INF] Расчет для опциона 14 был успешно занесен в базу данных
+2026-03-25 11:41:05.172 [INF] Расчет для опциона 15 был успешно занесен в базу данных
+2026-03-25 11:41:05.178 [INF] Расчет для опциона 16 был успешно занесен в базу данных
+2026-03-25 11:41:05.186 [INF] Расчет для опциона 17 был успешно занесен в базу данных
+2026-03-25 11:41:05.192 [INF] Расчет для опциона 18 был успешно занесен в базу данных
+2026-03-25 11:41:05.197 [INF] Расчет для опциона 19 был успешно занесен в базу данных
+2026-03-25 11:41:05.203 [INF] Расчет для опциона 20 был успешно занесен в базу данных
+2026-03-25 11:41:05.208 [INF] Расчет для опциона 21 был успешно занесен в базу данных
+2026-03-25 11:41:05.214 [INF] Расчет для опциона 22 был успешно занесен в базу данных
+2026-03-25 11:41:05.221 [INF] Расчет для опциона 23 был успешно занесен в базу данных
+2026-03-25 11:41:05.228 [INF] Расчет для опциона 24 был успешно занесен в базу данных
+2026-03-25 11:41:05.236 [INF] Расчет для опциона 25 был успешно занесен в базу данных
+2026-03-25 11:41:05.242 [INF] Расчет для опциона 26 был успешно занесен в базу данных
+2026-03-25 11:41:43.463 [INF] Начало вычислений
+2026-03-25 11:41:45.665 [INF] Расчет для опциона 1 был успешно занесен в базу данных
+2026-03-25 11:41:45.670 [INF] Расчет для опциона 2 был успешно занесен в базу данных
+2026-03-25 11:41:45.675 [INF] Расчет для опциона 3 был успешно занесен в базу данных
+2026-03-25 11:41:45.685 [INF] Расчет для опциона 4 был успешно занесен в базу данных
+2026-03-25 11:41:45.690 [INF] Расчет для опциона 5 был успешно занесен в базу данных
+2026-03-25 11:41:45.706 [INF] Расчет для опциона 6 был успешно занесен в базу данных
+2026-03-25 11:41:45.712 [INF] Расчет для опциона 7 был успешно занесен в базу данных
+2026-03-25 11:41:45.716 [INF] Расчет для опциона 8 был успешно занесен в базу данных
+2026-03-25 11:41:45.723 [INF] Расчет для опциона 9 был успешно занесен в базу данных
+2026-03-25 11:41:45.728 [INF] Расчет для опциона 10 был успешно занесен в базу данных
+2026-03-25 11:41:45.733 [INF] Расчет для опциона 11 был успешно занесен в базу данных
+2026-03-25 11:41:45.741 [INF] Расчет для опциона 12 был успешно занесен в базу данных
+2026-03-25 11:41:45.746 [INF] Расчет для опциона 13 был успешно занесен в базу данных
+2026-03-25 11:41:45.752 [INF] Расчет для опциона 14 был успешно занесен в базу данных
+2026-03-25 11:41:45.758 [INF] Расчет для опциона 15 был успешно занесен в базу данных
+2026-03-25 11:41:45.763 [INF] Расчет для опциона 16 был успешно занесен в базу данных
+2026-03-25 11:41:45.769 [INF] Расчет для опциона 17 был успешно занесен в базу данных
+2026-03-25 11:41:45.774 [INF] Расчет для опциона 18 был успешно занесен в базу данных
+2026-03-25 11:41:45.781 [INF] Расчет для опциона 19 был успешно занесен в базу данных
+2026-03-25 11:41:45.787 [INF] Расчет для опциона 20 был успешно занесен в базу данных
+2026-03-25 11:41:45.793 [INF] Расчет для опциона 21 был успешно занесен в базу данных
+2026-03-25 11:41:45.801 [INF] Расчет для опциона 22 был успешно занесен в базу данных
+2026-03-25 11:41:45.807 [INF] Расчет для опциона 23 был успешно занесен в базу данных
+2026-03-25 11:41:45.813 [INF] Расчет для опциона 24 был успешно занесен в базу данных
+2026-03-25 11:41:45.820 [INF] Расчет для опциона 25 был успешно занесен в базу данных
+2026-03-25 11:41:45.826 [INF] Расчет для опциона 26 был успешно занесен в базу данных
+2026-03-25 11:42:45.864 [INF] Начало вычислений
+2026-03-25 11:42:46.009 [INF] Расчет для опциона 1 был успешно занесен в базу данных
+2026-03-25 11:42:46.014 [INF] Расчет для опциона 2 был успешно занесен в базу данных
+2026-03-25 11:42:46.019 [INF] Расчет для опциона 3 был успешно занесен в базу данных
+2026-03-25 11:42:46.025 [INF] Расчет для опциона 4 был успешно занесен в базу данных
+2026-03-25 11:42:46.031 [INF] Расчет для опциона 5 был успешно занесен в базу данных
+2026-03-25 11:42:46.036 [INF] Расчет для опциона 6 был успешно занесен в базу данных
+2026-03-25 11:42:46.042 [INF] Расчет для опциона 7 был успешно занесен в базу данных
+2026-03-25 11:42:46.047 [INF] Расчет для опциона 8 был успешно занесен в базу данных
+2026-03-25 11:42:46.053 [INF] Расчет для опциона 9 был успешно занесен в базу данных
+2026-03-25 11:42:46.058 [INF] Расчет для опциона 10 был успешно занесен в базу данных
+2026-03-25 11:42:46.063 [INF] Расчет для опциона 11 был успешно занесен в базу данных
+2026-03-25 11:42:46.071 [INF] Расчет для опциона 12 был успешно занесен в базу данных
+2026-03-25 11:42:46.076 [INF] Расчет для опциона 13 был успешно занесен в базу данных
+2026-03-25 11:42:46.081 [INF] Расчет для опциона 14 был успешно занесен в базу данных
+2026-03-25 11:42:46.088 [INF] Расчет для опциона 15 был успешно занесен в базу данных
+2026-03-25 11:42:46.093 [INF] Расчет для опциона 16 был успешно занесен в базу данных
+2026-03-25 11:42:46.101 [INF] Расчет для опциона 17 был успешно занесен в базу данных
+2026-03-25 11:42:46.109 [INF] Расчет для опциона 18 был успешно занесен в базу данных
+2026-03-25 11:42:46.114 [INF] Расчет для опциона 19 был успешно занесен в базу данных
+2026-03-25 11:42:46.121 [INF] Расчет для опциона 20 был успешно занесен в базу данных
+2026-03-25 11:42:46.127 [INF] Расчет для опциона 21 был успешно занесен в базу данных
+2026-03-25 11:42:46.136 [INF] Расчет для опциона 22 был успешно занесен в базу данных
+2026-03-25 11:42:46.143 [INF] Расчет для опциона 23 был успешно занесен в базу данных
+2026-03-25 11:42:46.152 [INF] Расчет для опциона 24 был успешно занесен в базу данных
+2026-03-25 11:42:46.161 [INF] Расчет для опциона 25 был успешно занесен в базу данных
+2026-03-25 11:42:46.170 [INF] Расчет для опциона 26 был успешно занесен в базу данных
+2026-03-25 14:02:14.650 [INF] Начало вычислений
+2026-03-25 14:02:17.410 [INF] Расчет для опциона 1 был успешно занесен в базу данных
+2026-03-25 14:02:17.415 [INF] Расчет для опциона 2 был успешно занесен в базу данных
+2026-03-25 14:02:17.420 [INF] Расчет для опциона 3 был успешно занесен в базу данных
+2026-03-25 14:02:17.433 [INF] Расчет для опциона 4 был успешно занесен в базу данных
+2026-03-25 14:02:17.438 [INF] Расчет для опциона 5 был успешно занесен в базу данных
+2026-03-25 14:02:17.453 [INF] Расчет для опциона 6 был успешно занесен в базу данных
+2026-03-25 14:02:17.459 [INF] Расчет для опциона 7 был успешно занесен в базу данных
+2026-03-25 14:02:17.464 [INF] Расчет для опциона 8 был успешно занесен в базу данных
+2026-03-25 14:02:17.471 [INF] Расчет для опциона 9 был успешно занесен в базу данных
+2026-03-25 14:02:17.476 [INF] Расчет для опциона 10 был успешно занесен в базу данных
+2026-03-25 14:02:17.482 [INF] Расчет для опциона 11 был успешно занесен в базу данных
+2026-03-25 14:02:17.491 [INF] Расчет для опциона 12 был успешно занесен в базу данных
+2026-03-25 14:02:17.497 [INF] Расчет для опциона 13 был успешно занесен в базу данных
+2026-03-25 14:02:17.503 [INF] Расчет для опциона 14 был успешно занесен в базу данных
+2026-03-25 14:02:17.509 [INF] Расчет для опциона 15 был успешно занесен в базу данных
+2026-03-25 14:02:17.515 [INF] Расчет для опциона 16 был успешно занесен в базу данных
+2026-03-25 14:02:17.523 [INF] Расчет для опциона 17 был успешно занесен в базу данных
+2026-03-25 14:02:17.528 [INF] Расчет для опциона 18 был успешно занесен в базу данных
+2026-03-25 14:02:17.534 [INF] Расчет для опциона 19 был успешно занесен в базу данных
+2026-03-25 14:02:17.541 [INF] Расчет для опциона 20 был успешно занесен в базу данных
+2026-03-25 14:02:17.547 [INF] Расчет для опциона 21 был успешно занесен в базу данных
+2026-03-25 14:02:17.555 [INF] Расчет для опциона 22 был успешно занесен в базу данных
+2026-03-25 14:02:17.561 [INF] Расчет для опциона 23 был успешно занесен в базу данных
+2026-03-25 14:02:17.566 [INF] Расчет для опциона 24 был успешно занесен в базу данных
+2026-03-25 14:02:17.576 [INF] Расчет для опциона 25 был успешно занесен в базу данных
+2026-03-25 14:02:17.582 [INF] Расчет для опциона 26 был успешно занесен в базу данных

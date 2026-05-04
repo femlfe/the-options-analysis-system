@@ -20,7 +20,7 @@
     margin: 2em;
     display: grid;
     grid-gap: 1.5em;
-    grid-template-columns: repeat(auto-fill, 18em);
+    grid-template-columns: repeat(auto-fill, 20em);
 }
 
 .inf{
@@ -115,3 +115,57 @@
         color: #5D5C5C;
 
 }
+
+ /* Дополнительные стили только для графиков греков*/
+        .greek-chart-container {
+            margin-left: 30vh;
+            margin-right: 30vh;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            background-color: #FDFDFD;
+            border: 0.2em solid #A3B6D1;
+            border-radius: 1em;
+            overflow: hidden;
+        }
+        
+        .greek-chart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+            background-color: #F9FAFC;
+            border-bottom: 0.2em solid #A3B6D1;
+        }
+        
+        .greek-chart-title {
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #5D5C5C;
+        }
+        
+        .close-greek-chart {
+            cursor: pointer;
+            padding: 4px 12px;
+            background-color: #F0F2F5;
+            border: 1px solid #A3B6D1;
+            border-radius: 0.5em;
+            font-size: 0.85em;
+            color: #5D5C5C;
+            transition: all 0.2s;
+        }
+        
+        .close-greek-chart:hover {
+            background-color: #E4E8EF;
+        }
+        
+        .greek-chart-canvas {
+            padding: 20px;
+            height: 300px;
+        }
+        
+        @media (max-width: 768px) {
+            .greek-chart-container {
+                margin-left: 1em;
+                margin-right: 1em;
+            }
+        }
